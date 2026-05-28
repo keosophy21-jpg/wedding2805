@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&family=Hanuman:wght@400;700&family=Inter:wght@400;500;600;700 &display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Kantumruy Pro", "Inter", system-ui, -apple-system, sans-serif;
+  --font-khmer: "Kantumruy Pro", "Inter", sans-serif;
+  --font-serif-khmer: "Hanuman", serif;
+  
+  --color-wedding-50: #fff1f2;
+  --color-wedding-100: #ffe4e6;
+  --color-wedding-200: #fecdd3;
+  --color-wedding-300: #fda4af;
+  --color-wedding-400: #fb7185;
+  --color-wedding-500: #f43f5e;
+  --color-wedding-600: #e11d48;
+  --color-wedding-700: #be123c;
+  --color-wedding-800: #9f1239;
+  --color-wedding-900: #881337;
+  --color-wedding-950: #4c0519;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FDFBF7;
+  color: #1e293b;
+}
+
+/* Custom wedding elements */
+.wedding-card-glow {
+  box-shadow: 0 10px 30px -10px rgba(244, 63, 94, 0.15);
+}
+
+.khmer-serif {
+  font-family: var(--font-serif-khmer);
+}

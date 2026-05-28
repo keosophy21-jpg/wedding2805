@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Guest Manager",
+  "description": "ប្រព័ន្ធកត់ត្រានិងគ្រប់គ្រងបញ្ជីភ្ញៀវមង្គលការ (Wedding Guest Registration & Management System in Khmer)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
